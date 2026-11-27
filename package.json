@@ -1,0 +1,17 @@
+{
+  "name": "c10-longterm-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "C10 Build Your Own Agent：五层架构 + KSTAR 四层记忆 + 技能自动固化的长期智能体骨架",
+  "main": "src/cli.mjs",
+  "bin": { "agent": "src/cli.mjs" },
+  "scripts": {
+    "test": "node --test test/agent.test.js",
+    "demo": "node src/cli.mjs run 数一下当前目录 --dir=.",
+    "memory": "node src/cli.mjs memory",
+    "skills": "node src/cli.mjs skills"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
